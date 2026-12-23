@@ -1,0 +1,18 @@
+# Dependencies and test output
+node_modules/
+test-results/
+playwright-report/
+capturas/
+
+# Build output (created by npm run preparar)
+publicar-palacio/
+publicar-palacio.zip
+
+# Private: project notes, the Spanish working guide and the draft privacy policy
+CLAUDE.md
+AGENTS.md
+GUIA-ES.md
+politica-de-datos.html
+
+# macOS
+.DS_Store

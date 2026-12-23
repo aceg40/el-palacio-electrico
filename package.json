@@ -1,0 +1,20 @@
+{
+  "name": "palacio-electrico",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web de El Palacio Eléctrico",
+  "scripts": {
+    "start": "http-server . -p 5500 -c-1 -o",
+    "test": "playwright test",
+    "preparar": "node preparar.js",
+    "test:ver": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "fotos": "playwright test tests/capturas.spec.js",
+    "reporte": "playwright show-report",
+    "instalar-navegadores": "playwright install chromium webkit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "http-server": "^14.1.1"
+  }
+}
